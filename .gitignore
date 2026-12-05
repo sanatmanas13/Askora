@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / local config
+.env
+
+# Runtime data (created by the app, never commit)
+knowledgehub.db
+uploads/*
+!uploads/.gitkeep
+data/chroma/
+.gradio/
